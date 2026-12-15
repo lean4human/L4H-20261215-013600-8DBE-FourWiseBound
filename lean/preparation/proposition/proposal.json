@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Theorem 1.5 . Let $|X|=n\\geq 1$ . If $\\mathcal{F}\\subset 2^{X}$ is $4$ -wise union, then $\\delta(\\mathcal{F})\\leq 2^{n-5}.$ For every $n\\geq 5$ the bound is best possible.",
+      "id": "source-result",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → ∀ F : Family n, unionDeficitAtLeast F 4 1 →\n    ∃ x : Fin n, 32 * degree F x ≤ 2 ^ n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-bde79b09718ac1600273694eaafb32c909a6339a",
+  "reading": {
+    "en": {
+      "contribution": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+      "credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+      "motivation": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently.",
+      "statement": "Every four-wise union family on a nonempty $n$-element ground set has an element of degree at most $2^n/32$.",
+      "title": "Minimum degree in four-wise union families"
+    },
+    "zh": {
+      "contribution": "用一个低度元素见证最小度上界，并保留小全集的情形。",
+      "credit": "Peter Frankl 与 Jian Wang 在所引固定版本给出此结果或其应用。",
+      "motivation": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。",
+      "statement": "非空 $n$ 元全集上的四重并集族，至少有一个元素的度至多为 $2^n/32$。",
+      "title": "四重并集族的最小度上界"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-013600-8DBE-FourWiseBound",
+  "review_scope": {
+    "boundary_cases": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+    "correspondence": {
+      "conclusion": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+      "correspondence": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+      "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+      "hypotheses": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+      "reviewer": "site-review-Oja96Go0h3CMIl8gAKzoeBLFdN78E21i3mVldxK82X0",
+      "scope": "Section 1, Theorem 1.5 upper bound, page 2",
+      "source_statement": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases."
+    },
+    "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+    "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+    "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+    "preparer": "site-publication-bde79b09718ac1600273694eaafb32c909a6339a",
+    "reviewer": "site-review-Oja96Go0h3CMIl8gAKzoeBLFdN78E21i3mVldxK82X0",
+    "source_sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3",
+    "target_digest": "caed0ca402e3ac55a16bf0c9f73604843370cebc175c637ae22b12e208b7f029"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Peter Frankl",
+      "Jian Wang"
+    ],
+    "locator": "Section 1, Theorem 1.5 upper bound, page 2",
+    "path": "README.md",
+    "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+    "revision": "bde79b09718ac1600273694eaafb32c909a6339a",
+    "sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3"
+  },
+  "source_digest": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3",
+  "sources": {
+    "README.md": {
+      "sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Powerset\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Analysis.Real.Sqrt\n\nopen scoped BigOperators\n\nabbrev Family (n : ℕ) := Finset (Finset (Fin n))\n\ndef degree {n : ℕ} (F : Family n) (x : Fin n) : ℕ :=\n  (F.filter fun A => x ∈ A).card\n\ndef unionDeficitAtLeast {n : ℕ} (F : Family n) (r d : ℕ) : Prop :=\n  ∀ A : Fin r → Finset (Fin n), (∀ i, A i ∈ F) →\n    ((Finset.univ.biUnion A).card : ℕ) + d ≤ n\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → ∀ F : Family n, unionDeficitAtLeast F 4 1 →\n    ∃ x : Fin n, 32 * degree F x ≤ 2 ^ n\n",
+    "state": "preparing",
+    "target_digest": "caed0ca402e3ac55a16bf0c9f73604843370cebc175c637ae22b12e208b7f029"
+  },
+  "target_id": "proposition"
+}
