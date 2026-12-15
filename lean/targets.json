@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DBE-FourWiseBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "caed0ca402e3ac55a16bf0c9f73604843370cebc175c637ae22b12e208b7f029",
+      "source": {
+        "revision": "bde79b09718ac1600273694eaafb32c909a6339a",
+        "path": "README.md",
+        "sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3",
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, Theorem 1.5 upper bound, page 2",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every four-wise union family on a nonempty $n$-element ground set has an element of degree at most $2^n/32$.",
+          "title": "Minimum degree in four-wise union families",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "非空 $n$ 元全集上的四重并集族，至少有一个元素的度至多为 $2^n/32$。",
+          "title": "四重并集族的最小度上界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
