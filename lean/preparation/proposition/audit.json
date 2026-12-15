@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At size below five the bound is less than one, and covering could be converted into a covering tuple of at most four sets.",
+      "clause": "source-result",
+      "conclusion": "The existence of a point of scaled degree at most the ground-set power of two is equivalent to the real bound.",
+      "definitions": "A point degree is the cardinality of its membership filter. A tuple of four chosen sets cannot cover the ground set.",
+      "dependencies": "Natural scaling avoids the truncated exponent issue on ground sets smaller than five.",
+      "hypotheses": "Four-wise union is imposed and no covering premise is needed, as families omitting a point have minimum degree zero.",
+      "nonvacuity": "The singleton family on five points is four-wise union and reaches degree one at every point.",
+      "quantifiers": "The size is positive and all families on that size are included, including an empty family.",
+      "scope_and_credit": "This is the upper bound of Theorem one dot five, established by the elementary and Fourier cases in Sections two and three.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ed1bbb7050b313c068d67f4a23b4a0c9eac80d835cec556b8e84197e38d37349",
+  "repository": "lean4human/L4H-20261215-013600-8DBE-FourWiseBound",
+  "reviewer_operation": "site-review-Oja96Go0h3CMIl8gAKzoeBLFdN78E21i3mVldxK82X0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 1, Theorem 1.5 upper bound, page 2 against the frozen source and its definitions. Encoding the bound by multiplication by thirty-two covers the small positive sizes as well.",
+  "source_digest": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3",
+  "target_id": "proposition"
+}
