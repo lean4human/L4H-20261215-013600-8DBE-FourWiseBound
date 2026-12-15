@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "caed0ca402e3ac55a16bf0c9f73604843370cebc175c637ae22b12e208b7f029",
-      "source": {
-        "revision": "bde79b09718ac1600273694eaafb32c909a6339a",
-        "path": "README.md",
-        "sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3",
-        "authors": [
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 1, Theorem 1.5 upper bound, page 2",
-        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
-      },
       "reading": {
         "en": {
           "statement": "Every four-wise union family on a nonempty $n$-element ground set has an element of degree at most $2^n/32$.",
@@ -36,7 +23,44 @@
           "title": "四重并集族的最小度上界",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+        "correspondence": {
+          "conclusion": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+          "correspondence": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases.",
+          "reviewer": "site-review-Oja96Go0h3CMIl8gAKzoeBLFdN78E21i3mVldxK82X0",
+          "scope": "Section 1, Theorem 1.5 upper bound, page 2",
+          "source_statement": "The low-degree witness expresses the minimum on a nonempty finite set. The scaling by thirty-two preserves the small-ground-set cases."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "f6dd0a53dcb4039f48b8af1201268ba60b781814056fbc9c269228dbbeba666a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ed1bbb7050b313c068d67f4a23b4a0c9eac80d835cec556b8e84197e38d37349"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-bde79b09718ac1600273694eaafb32c909a6339a",
+        "reviewer": "site-review-Oja96Go0h3CMIl8gAKzoeBLFdN78E21i3mVldxK82X0",
+        "source_sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3",
+        "target_digest": "caed0ca402e3ac55a16bf0c9f73604843370cebc175c637ae22b12e208b7f029"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, Theorem 1.5 upper bound, page 2",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+        "revision": "bde79b09718ac1600273694eaafb32c909a6339a",
+        "sha256": "f175ade60690ed7615ea5b773a7fed65239cdbe18d1ef20083a88254b66081d3"
+      },
+      "state": "ready",
+      "target_digest": "caed0ca402e3ac55a16bf0c9f73604843370cebc175c637ae22b12e208b7f029"
     }
   }
 }
